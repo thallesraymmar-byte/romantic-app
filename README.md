@@ -207,3 +207,4 @@ O projeto já contém o arquivo `netlify.toml` preparado para Single Page Applic
 5. Em "Build settings", o comando será `npm run build` e o diretório será `dist`.
 6. Adicione em "Environment variables" as mesmas chaves do `.env` (`VITE_SUPABASE_URL` e `VITE_SUPABASE_ANON_KEY`).
 7. Clique em "Deploy site".
+# romantic-app
